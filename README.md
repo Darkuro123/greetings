@@ -8,12 +8,6 @@ Ejecuta le sigueinte coamndo para instalar el paquete:
 go get -u github.com/Darkuro123/greetings
 ```
 
-import (
-	"fmt"
-	"log"
-
-	"github.com/Darkuro123/greetings"
-)
 ## Uso
 
 ```go
